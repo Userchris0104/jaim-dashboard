@@ -501,23 +501,6 @@ export default function Dashboard() {
           </ul>
         </nav>
 
-        {/* Upgrade CTA */}
-        {sidebarOpen && (
-          <div className="px-4 pt-4">
-            <Link
-              to="/pricing"
-              className="block w-full p-4 rounded-2xl bg-gradient-to-br from-violet-600 via-indigo-600 to-purple-700 text-white text-center hover:shadow-xl hover:shadow-violet-500/25 transition-all duration-300 group"
-            >
-              <div className="flex items-center justify-center gap-2 mb-1">
-                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M5 2a2 2 0 00-2 2v14l3.5-2 3.5 2 3.5-2 3.5 2V4a2 2 0 00-2-2H5zm4.707 5.707a1 1 0 00-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L8.414 11H12a1 1 0 100-2H8.414l1.293-1.293z" clipRule="evenodd" />
-                </svg>
-                <span className="font-bold text-sm">Upgrade Plan</span>
-              </div>
-              <span className="text-xs text-violet-200 group-hover:text-white transition-colors">Get unlimited ads & A/B testing</span>
-            </Link>
-          </div>
-        )}
 
         {/* Store Info */}
         {sidebarOpen && (
@@ -537,9 +520,9 @@ export default function Dashboard() {
                   <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse shadow-lg shadow-emerald-500/50"></span>
                   Connected
                 </div>
-                <Link to="/pricing" className="px-2 py-1 bg-gradient-to-r from-indigo-100 to-violet-100 text-indigo-700 rounded-lg text-xs font-semibold hover:from-indigo-200 hover:to-violet-200 transition-all">
+                <span className="px-2 py-1 bg-gradient-to-r from-indigo-100 to-violet-100 text-indigo-700 rounded-lg text-xs font-semibold">
                   Starter
-                </Link>
+                </span>
               </div>
             </div>
           </div>

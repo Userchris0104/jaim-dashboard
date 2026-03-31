@@ -20,8 +20,8 @@ export async function loader({ request, context }: Route.LoaderArgs) {
   if (storeSearch) {
     // Search for store by domain or name containing the search term
     const result = await db.db
-      .prepare("SELECT * FROM stores WHERE shop_domain LIKE ? OR shop_domain LIKE ? LIMIT 1")
-      .bind(`%${storeSearch}%`, `${storeSearch}%`)
+      .prepare("SELECT * FROM stores WHERE shopify_domain LIKE ? OR shop_name LIKE ? LIMIT 1")
+      .bind(`%${storeSearch}%`, `%${storeSearch}%`)
       .first();
     store = result;
   }
