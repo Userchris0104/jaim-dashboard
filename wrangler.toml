@@ -1,0 +1,19 @@
+name = "jaim-dashboard"
+pages_build_output_dir = "./build/client"
+compatibility_date = "2024-12-30"
+compatibility_flags = ["nodejs_compat"]
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "jaim-db"
+database_id = "ed61401a-facc-4416-98d4-9063ee281a99"
+
+# R2 Storage binding for generated ad images
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "jaim-assets"
+
+# Environment variables (secrets should be set via wrangler secret)
+[vars]
+ENVIRONMENT = "production"

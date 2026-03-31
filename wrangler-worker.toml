@@ -1,0 +1,21 @@
+name = "jaim-dashboard-worker"
+main = "build/client/_worker.js"
+compatibility_date = "2024-12-30"
+compatibility_flags = ["nodejs_compat"]
+
+[site]
+bucket = "build/client"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "jaim-db"
+database_id = "ed61401a-facc-4416-98d4-9063ee281a99"
+
+# R2 Storage binding
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "jaim-assets"
+
+[vars]
+ENVIRONMENT = "production"
